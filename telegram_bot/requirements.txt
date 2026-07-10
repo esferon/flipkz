@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]==21.7
+anthropic==0.39.0
+faster-whisper==1.0.3
+edge-tts==6.1.19
+python-dotenv==1.0.1
